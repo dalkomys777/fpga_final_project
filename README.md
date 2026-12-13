@@ -6,7 +6,7 @@ FPGA 공통과제인 디지털 시계·스톱워치와, STM32·FPGA를 연동한
 
 ## 자료 바로가기
 
-- [최종 발표 PPT v4](presentation/B조_최종시연_발표자료_v4.pptx) · [최종 발표 PDF](presentation/B조_최종시연_발표자료_v4.pdf) · [기획 발표](presentation/B조_기획발표.pptx)
+- [최종 발표 PPT v4](presentation/B조_프로젝트_최종시연_발표자료.pptx) · [최종 발표 PDF](presentation/B조_프로젝트_최종시연_발표자료.pdf) · [기획 발표](presentation/B조_기획발표.pptx)
 - [공통과제 소스·조작 방법](common_clock_stopwatch/README.md) · [시연 영상](common_clock_stopwatch/evidence/clock_stopwatch_demo.mp4)
 - [자유과제 전체 안내](free_project/README_먼저읽기.md)
 - [STM32 전체 프로젝트](free_project/01_STM32) · [최신 FPGA 버튼 선택형](free_project/02_FPGA/current_button_modes)
