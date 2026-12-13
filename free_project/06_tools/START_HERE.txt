@@ -1,0 +1,2 @@
+﻿Python 3 필요. pip install -r requirements.txt 후 python live_sensor.py 실행.
+이 복사본으로 새 기록을 만들면 묶음 루트 evidence/sensor_live에 저장됩니다.

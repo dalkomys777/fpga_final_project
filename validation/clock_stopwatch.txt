@@ -1,0 +1,3 @@
+VCD info: dumpfile wave.vcd opened for output.
+PASS clock/calendar/weekday/stopwatch/buttons/display scan
+C:\Users\young\Documents\Codex\2026-09-27\https-chatgpt-com-share-6ab8d073-f584\deliverables\github_fpga_final_project\common_clock_stopwatch\sim\tb_clock_stopwatch.v:30: $finish called at 3925000 (1ps)

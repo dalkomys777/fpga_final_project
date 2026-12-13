@@ -1,0 +1,3 @@
+VCD info: dumpfile wave.vcd opened for output.
+PASS: packet CRC, moving average, baseline guard, hysteresis endpoint, clear
+C:\Users\young\Documents\Codex\2026-09-27\https-chatgpt-com-share-6ab8d073-f584\deliverables\github_fpga_final_project\free_project\02_FPGA\current_button_modes\sim\tb_etch_endpoint.v:132: $finish called at 508610000 (1ps)

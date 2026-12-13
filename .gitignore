@@ -1,0 +1,10 @@
+**/.Xil/
+**/__pycache__/
+**/build/
+**/vivado/
+*.jou
+*.log
+*.vcd
+*.vvp
+.DS_Store
+Thumbs.db

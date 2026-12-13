@@ -1,0 +1,2 @@
+PASS: 1162 real samples over SPI at 781.25kHz, 50MHz clock, all LED values checked, endpoint=1
+C:\Users\young\Documents\Codex\2026-09-27\https-chatgpt-com-share-6ab8d073-f584\deliverables\github_fpga_final_project\free_project\02_FPGA\current_button_modes\sim\tb_sensor_spi_replay.v:1261: $finish called at 61121517000 (1ps)

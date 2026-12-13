@@ -1,0 +1,23 @@
+[
+  {
+    "file": "20261207_171525_285811.csv",
+    "mode_inferred": "안정 판정만 — 데이터 재계산으로 추정",
+    "rows": 490,
+    "detection_recording_seconds": 6.063,
+    "csv_row_including_header": 303
+  },
+  {
+    "file": "20261207_171609_359724.csv",
+    "mode_inferred": "이동평균만 — 데이터 재계산으로 추정",
+    "rows": 388,
+    "detection_recording_seconds": 2.369,
+    "csv_row_including_header": 118
+  },
+  {
+    "file": "20261207_171635_030365.csv",
+    "mode_inferred": "이동평균 + 안정 판정",
+    "rows": 385,
+    "detection_recording_seconds": 4.036,
+    "csv_row_including_header": 201
+  }
+]

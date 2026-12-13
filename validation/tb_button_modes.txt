@@ -1,0 +1,2 @@
+PASS four modes, startup, transient, hysteresis, consecutive, reset, debounce/hold
+C:\Users\young\Documents\Codex\2026-09-27\https-chatgpt-com-share-6ab8d073-f584\deliverables\github_fpga_final_project\free_project\02_FPGA\current_button_modes\sim\tb_button_modes.v:41: $finish called at 19240000 (1ps)

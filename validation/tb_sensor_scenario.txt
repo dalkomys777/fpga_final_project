@@ -1,0 +1,2 @@
+PASS default 16-sample average / 4 confirmations: startup, dip, noise, ramp, latch, clear; detection sample=1669 nominal seconds=33.400000
+C:\Users\young\Documents\Codex\2026-09-27\https-chatgpt-com-share-6ab8d073-f584\deliverables\github_fpga_final_project\free_project\02_FPGA\current_button_modes\sim\tb_sensor_scenario.v:43: $finish called at 139920000 (1ps)
